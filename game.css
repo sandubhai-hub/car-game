@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+}
+
+#gameContainer {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+}
+
+#gameCanvas {
+    background: url('road.png') repeat-y center;
+    background-size: cover;
+    display: block;
+    margin: auto;
+}
+
+#scoreBoard {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
